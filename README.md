@@ -1,6 +1,6 @@
 # University-Network
 
-**Course:** Computer Networks (CSE405)  
+**Course:** Computer Networks  
 **Institution:** East West University  
 **Semester:** Fall 2025  
 
